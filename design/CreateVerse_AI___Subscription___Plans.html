@@ -1,0 +1,489 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CreateVerse AI — Subscription &amp; Plans</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="84225d025ae03515===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'warning': '#F59E0B',
+        'on-warning': '#271400',
+        'light-primary': '#630ED4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7C3AED',
+        'light-on-primary-container': '#EDE0FF',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#316BF3',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#7D3D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A15100',
+        'light-on-tertiary-container': '#FFE0CD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FEF7FF',
+        'light-on-background': '#1D1A24',
+        'light-surface': '#FEF7FF',
+        'light-surface-dim': '#DFD7E6',
+        'light-surface-bright': '#FEF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F1FF',
+        'light-surface-container': '#F3EBFA',
+        'light-surface-container-high': '#EDE5F4',
+        'light-surface-container-highest': '#E8DFEE',
+        'light-on-surface': '#1D1A24',
+        'light-surface-variant': '#E9DEF4',
+        'light-on-surface-variant': '#4A4455',
+        'light-outline': '#7B7487',
+        'light-outline-variant': '#CCC3D8',
+        'light-inverse-surface': '#332F39',
+        'light-inverse-on-surface': '#F6EEFC',
+        'light-inverse-primary': '#D2BBFF',
+        'dark-primary': '#D2BBFF',
+        'dark-on-primary': '#3F008E',
+        'dark-primary-container': '#7C3AED',
+        'dark-on-primary-container': '#EDE0FF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-tertiary': '#FFB784',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#A15100',
+        'dark-on-tertiary-container': '#FFE0CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15121B',
+        'dark-on-background': '#E8DFEE',
+        'dark-surface': '#15121B',
+        'dark-surface-dim': '#15121B',
+        'dark-surface-bright': '#3C3742',
+        'dark-surface-container-lowest': '#100D16',
+        'dark-surface-container-low': '#1D1A24',
+        'dark-surface-container': '#221E28',
+        'dark-surface-container-high': '#2C2833',
+        'dark-surface-container-highest': '#37333E',
+        'dark-on-surface': '#E8DFEE',
+        'dark-surface-variant': '#4A4455',
+        'dark-on-surface-variant': '#CCC3D8',
+        'dark-outline': '#958DA1',
+        'dark-outline-variant': '#4A4455',
+        'dark-inverse-surface': '#E8DFEE',
+        'dark-inverse-on-surface': '#332F39',
+        'dark-inverse-primary': '#732EE4',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alatsi"', 'sans-serif'],
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex bg-light-surface dark:bg-dark-surface">
+
+    <!-- Persistent Studio Sidebar (Shell Parity with CreateVerseDashboard) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-r border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand Mark -->
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome_motion</span>
+            </div>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">CreateVerse AI</span>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2 py-0.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary">OWNER</span>
+        </div>
+
+        <!-- Navigation Groups -->
+        <nav aria-label="Studio navigation" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider">Workspace</span>
+            <a href="#home" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+              <span data-design-text-token="label-md">Home</span>
+            </a>
+            <a href="#create-video" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+              <span data-design-text-token="label-md">Create New Video</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider">Studios</span>
+            <a href="#script-writer" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_note</span>
+              <span data-design-text-token="label-md">AI Script Writer</span>
+            </a>
+            <a href="#storyboard" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_carousel</span>
+              <span data-design-text-token="label-md">Storyboard Studio</span>
+            </a>
+            <a href="#voice-studio" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">graphic_eq</span>
+              <span data-design-text-token="label-md">AI Voice Studio</span>
+            </a>
+            <a href="#character-studio" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">face_retouching_natural</span>
+              <span data-design-text-token="label-md">Character Studio</span>
+            </a>
+            <a href="#image-gen" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">image</span>
+              <span data-design-text-token="label-md">AI Image Generator</span>
+            </a>
+            <a href="#video-gen" class="flex items-center justify-between gap-gutter-xs px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">video_stable</span>
+                <span data-design-text-token="label-md">AI Video Generator</span>
+              </span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">KLING</span>
+            </a>
+            <a href="#sound-studio" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">music_note</span>
+              <span data-design-text-token="label-md">Sound Studio</span>
+            </a>
+            <a href="#video-editor" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">movie_edit</span>
+              <span data-design-text-token="label-md">Video Editor</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider">Library</span>
+            <a href="#projects" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder_open</span>
+              <span data-design-text-token="label-md">My Projects</span>
+            </a>
+            <a href="#media-library" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">perm_media</span>
+              <span data-design-text-token="label-md">Media Library</span>
+            </a>
+            <a href="#templates" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard_customize</span>
+              <span data-design-text-token="label-md">Templates</span>
+            </a>
+            <a href="#brand-kit" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">palette</span>
+              <span data-design-text-token="label-md">Brand Kit</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Account Footer (Active: Subscription & Credits) -->
+      <div class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <a href="#billing" aria-current="page" class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-1.5 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-md">Subscription &amp; Credits</span>
+          </span>
+        </a>
+        <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-md">Settings</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Top Studio Header -->
+      <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Subscription &amp; Plans</h1>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            Owner Access · All Features Free
+          </span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light or dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change cursor-pointer">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">light_mode</span>
+          </button>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">movie_edit</span>
+            <span data-design-text-token="label-lg">Create Video</span>
+          </button>
+
+          <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="Owner Account" class="w-10 h-10 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center font-label text-label-md">
+            <span data-design-text-token="label-md">OW</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-gutter-lg max-w-[1360px] w-full mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- Owner Free Access Banner -->
+        <section aria-labelledby="owner-banner-title" class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-primary dark:border-dark-primary p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <h2 id="owner-banner-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Owner Account Active — All Features Free</h2>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm">
+                  <span data-design-text-token="label-sm">₹0 / Unlimited</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+                Verified lifetime free access is locked exclusively to <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface">pawanbhokare2002@gmail.com</span>. All other users must subscribe via Razorpay in INR.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md px-gutter-md py-2 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface tabular-nums">
+              Provider Spend: ₹0.00 billed
+            </span>
+          </div>
+        </section>
+
+        <!-- Customer Pricing Plans (INR / Razorpay) -->
+        <section aria-labelledby="plans-heading" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="plans-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Customer Subscription Plans</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Configured monthly INR tiers with sustainable credit allocations and Razorpay webhook billing.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- BASIC ₹199/mo -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Basic</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Beginners &amp; students</p>
+                  </div>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2.5 py-0.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant">STARTER</span>
+                </header>
+
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">₹199</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">/ month</span>
+                </div>
+
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>Idea-to-script &amp; basic editor</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>Standard AI voices &amp; auto-subtitles</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>720p export · up to 10-min timeline</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>300 monthly studio credits</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer>
+                <button type="button" class="w-full py-2.5 px-gutter-md rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Configure Basic Plan</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- ADVANCE ₹399/mo -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-secondary dark:border-dark-secondary p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Advance</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">YouTube &amp; Instagram creators</p>
+                  </div>
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">
+                    <span data-design-text-token="label-sm">Popular</span>
+                  </span>
+                </header>
+
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">₹399</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">/ month</span>
+                </div>
+
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>Everything in Basic + 900 credits</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>Character profiles &amp; better voices</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>1080p export &amp; faster render queue</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>Kling Image-to-Video &amp; animated captions</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer>
+                <button type="button" class="w-full py-2.5 px-gutter-md rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Configure Advance Plan</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- PRO ₹499/mo -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-primary dark:border-dark-primary p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Pro</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Agencies &amp; serious creators</p>
+                  </div>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2.5 py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">FULL STUDIO</span>
+                </header>
+
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">₹499</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">/ month</span>
+                </div>
+
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>2,000 monthly credits + priority queue</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>Premium voices &amp; advanced audio mix</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>Character lock + Brand Kit + 1080p</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+                    <span>Commercial-use rights &amp; extended storage</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer>
+                <button type="button" class="w-full py-2.5 px-gutter-md rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Configure Pro Plan</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const root = document.documentElement;
+      try {
+        const saved = localStorage.getItem('createverse-theme');
+        if (saved === 'light') {
+          root.classList.remove('dark');
+          themeIcon.textContent = 'dark_mode';
+        }
+      } catch (e) {}
+
+      toggleBtn.addEventListener('click', function () {
+        const isDark = root.classList.toggle('dark');
+        themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        try {
+          localStorage.setItem('createverse-theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+      });
+    })();
+  </script>
+
+
+</body></html>

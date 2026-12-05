@@ -1,0 +1,526 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CreateVerse AI — 50s Yoga Video Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="84225d025ae03515===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'warning': '#F59E0B',
+        'on-warning': '#271400',
+        'light-primary': '#630ED4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7C3AED',
+        'light-on-primary-container': '#EDE0FF',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#316BF3',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#7D3D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A15100',
+        'light-on-tertiary-container': '#FFE0CD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FEF7FF',
+        'light-on-background': '#1D1A24',
+        'light-surface': '#FEF7FF',
+        'light-surface-dim': '#DFD7E6',
+        'light-surface-bright': '#FEF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F1FF',
+        'light-surface-container': '#F3EBFA',
+        'light-surface-container-high': '#EDE5F4',
+        'light-surface-container-highest': '#E8DFEE',
+        'light-on-surface': '#1D1A24',
+        'light-surface-variant': '#E9DEF4',
+        'light-on-surface-variant': '#4A4455',
+        'light-outline': '#7B7487',
+        'light-outline-variant': '#CCC3D8',
+        'light-inverse-surface': '#332F39',
+        'light-inverse-on-surface': '#F6EEFC',
+        'light-inverse-primary': '#D2BBFF',
+        'dark-primary': '#D2BBFF',
+        'dark-on-primary': '#3F008E',
+        'dark-primary-container': '#7C3AED',
+        'dark-on-primary-container': '#EDE0FF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-tertiary': '#FFB784',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#A15100',
+        'dark-on-tertiary-container': '#FFE0CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15121B',
+        'dark-on-background': '#E8DFEE',
+        'dark-surface': '#15121B',
+        'dark-surface-dim': '#15121B',
+        'dark-surface-bright': '#3C3742',
+        'dark-surface-container-lowest': '#100D16',
+        'dark-surface-container-low': '#1D1A24',
+        'dark-surface-container': '#221E28',
+        'dark-surface-container-high': '#2C2833',
+        'dark-surface-container-highest': '#37333E',
+        'dark-on-surface': '#E8DFEE',
+        'dark-surface-variant': '#4A4455',
+        'dark-on-surface-variant': '#CCC3D8',
+        'dark-outline': '#958DA1',
+        'dark-outline-variant': '#4A4455',
+        'dark-inverse-surface': '#E8DFEE',
+        'dark-inverse-on-surface': '#332F39',
+        'dark-inverse-primary': '#732EE4',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alatsi"', 'sans-serif'],
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex bg-light-surface dark:bg-dark-surface">
+
+    <!-- Persistent Studio Sidebar (Shell Parity) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-r border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand Mark -->
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome_motion</span>
+            </div>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">CreateVerse AI</span>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2 py-0.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary">OWNER</span>
+        </div>
+
+        <!-- Navigation Groups -->
+        <nav aria-label="Studio navigation" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider">Workspace</span>
+            <a href="#home" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+              <span data-design-text-token="label-md">Home</span>
+            </a>
+            <a href="#create-video" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">add_circle</span>
+              <span data-design-text-token="label-md">Create New Video</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider">Studios</span>
+            <a href="#script-writer" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_note</span>
+              <span data-design-text-token="label-md">AI Script Writer</span>
+            </a>
+            <a href="#storyboard" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_carousel</span>
+              <span data-design-text-token="label-md">Storyboard Studio</span>
+            </a>
+            <a href="#voice-studio" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">graphic_eq</span>
+              <span data-design-text-token="label-md">AI Voice Studio</span>
+            </a>
+            <a href="#character-studio" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">face_retouching_natural</span>
+              <span data-design-text-token="label-md">Character Studio</span>
+            </a>
+            <a href="#image-gen" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">image</span>
+              <span data-design-text-token="label-md">AI Image Generator</span>
+            </a>
+            <a href="#video-gen" class="flex items-center justify-between gap-gutter-xs px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">video_stable</span>
+                <span data-design-text-token="label-md">AI Video Generator</span>
+              </span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">KLING</span>
+            </a>
+            <a href="#sound-studio" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">music_note</span>
+              <span data-design-text-token="label-md">Sound Studio</span>
+            </a>
+            <a href="#video-editor" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">movie_edit</span>
+              <span data-design-text-token="label-md">Video Editor</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider">Library</span>
+            <a href="#projects" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder_open</span>
+              <span data-design-text-token="label-md">My Projects</span>
+            </a>
+            <a href="#media-library" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">perm_media</span>
+              <span data-design-text-token="label-md">Media Library</span>
+            </a>
+            <a href="#templates" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard_customize</span>
+              <span data-design-text-token="label-md">Templates</span>
+            </a>
+            <a href="#brand-kit" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">palette</span>
+              <span data-design-text-token="label-md">Brand Kit</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <a href="#billing" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">payments</span>
+          <span data-design-text-token="label-md">Subscription &amp; Credits</span>
+        </a>
+        <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-md">Settings</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Studio Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Top Studio Header -->
+      <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">50s Yoga Flow — Video Preview</h1>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+            5 Scenes · 50s · Owner Free
+          </span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light or dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change cursor-pointer">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">light_mode</span>
+          </button>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">movie_edit</span>
+            <span data-design-text-token="label-lg">Create Video</span>
+          </button>
+
+          <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="Owner Account" class="w-10 h-10 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center font-label text-label-md">
+            <span data-design-text-token="label-md">OW</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-gutter-lg max-w-[1360px] w-full mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- Interactive 50s Video Stage + Audio/Spec Sidebar -->
+        <section aria-label="50-second video player preview" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+          <!-- Video Stage (8 cols) -->
+          <div class="lg:col-span-8 rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden flex flex-col">
+            <div class="relative aspect-video bg-dark-surface-container-lowest">
+              <img id="stage-image" src="https://lh3.googleusercontent.com/aida/ALJJyrD_5_Lmx9KB31ARV_onbXZKXhtKRgGREQz7iUtipzM1yk8AR0ENNAnH5vC_UahuKpozQmEh1MtPLJUDsJ2zzsYV03VjnzMNKKVVrZMMe14Ki0jADbYJ3f79Rk5N8HlT0_qndAly4AvGBLcCXHs3gcvJKUP7oDXTsmzr8oguCRDZbnwM8d1iJYeO58ybpssp7xGCvpyJzvUgVbfWwlgnFzDHjMqfUreyy9Cbg83oUS7tyTQxuaH86-uV-926k9s" alt="Mountain Pose Tadasana" class="w-full h-full object-cover" data-stitch-original-src="5ee3d169f70bb0f4===../../images/yoga_pose_1_mountain.jpg">
+              <!-- Subtle Bottom Scrim for Caption Readability -->
+              <div class="absolute inset-x-0 bottom-0 p-gutter-md bg-dark-surface-container-lowest/95 flex flex-col gap-gutter-xs">
+                <span id="stage-pose-badge" data-design-text-token="label-sm" class="self-start px-2.5 py-0.5 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm">Scene 1 · Mountain Pose (Tadasana)</span>
+                <p id="stage-caption" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">
+                  Stand tall with feet grounded, lengthen your spine, and take three slow morning breaths.
+                </p>
+              </div>
+            </div>
+
+            <!-- Player Controls & 50s Progress Bar -->
+            <div class="p-gutter-md flex flex-col gap-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <button id="play-toggle" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md hover:opacity-90 cursor-pointer">
+                    <span id="play-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+                    <span id="play-label" data-design-text-token="label-md">Play 50s Preview</span>
+                  </button>
+                  <button id="reset-btn" type="button" aria-label="Restart preview" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">replay</span>
+                  </button>
+                </div>
+                <span id="time-readout" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">00:00 / 00:50</span>
+              </div>
+
+              <div class="w-full h-2 rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest overflow-hidden">
+                <div id="timeline-fill" class="h-full w-[20%] rounded-full bg-light-secondary-container dark:bg-dark-secondary-container transition-all duration-state-change"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Production Specs & Audio Mix (4 cols) -->
+          <aside class="lg:col-span-4 rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Production Settings</h2>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="p-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Duration</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">50s (5 × 10s)</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Aspect Ratio</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface">16:9 · 1080p</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Narrator Voice</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Kavya · Calm</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Audio Mix</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Ambient Flute + Ducking</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Owner Cost</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-success tabular-nums">0 cr (Free)</span>
+                </div>
+              </div>
+            </div>
+
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Click any yoga pose card below to jump to that 10-second scene, or press Play to preview all 50 seconds.
+            </p>
+          </aside>
+        </section>
+
+        <!-- 5 Yoga Positions Storyboard (5 x 10s) -->
+        <section aria-labelledby="storyboard-heading" class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 id="storyboard-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">5 Yoga Positions Storyboard</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">50 SECONDS TOTAL</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-gutter-md items-stretch">
+            <button type="button" data-scene-idx="0" class="scene-card text-left h-full rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-primary dark:border-dark-primary overflow-hidden flex flex-col cursor-pointer">
+              <div class="relative aspect-video">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_5_Lmx9KB31ARV_onbXZKXhtKRgGREQz7iUtipzM1yk8AR0ENNAnH5vC_UahuKpozQmEh1MtPLJUDsJ2zzsYV03VjnzMNKKVVrZMMe14Ki0jADbYJ3f79Rk5N8HlT0_qndAly4AvGBLcCXHs3gcvJKUP7oDXTsmzr8oguCRDZbnwM8d1iJYeO58ybpssp7xGCvpyJzvUgVbfWwlgnFzDHjMqfUreyy9Cbg83oUS7tyTQxuaH86-uV-926k9s" alt="Mountain Pose" class="w-full h-full object-cover" data-stitch-original-src="5ee3d169f70bb0f4===../../images/yoga_pose_1_mountain.jpg">
+                <span data-design-text-token="mono-sm" class="absolute bottom-1.5 right-1.5 px-1.5 py-0.5 rounded bg-dark-surface-container-lowest text-dark-on-surface font-mono text-mono-sm tabular-nums">00:00–00:10</span>
+              </div>
+              <div class="p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">1. Mountain Pose</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Tadasana · Grounding</span>
+              </div>
+            </button>
+
+            <button type="button" data-scene-idx="1" class="scene-card text-left h-full rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden flex flex-col cursor-pointer">
+              <div class="relative aspect-video">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6j_WABkwMKiD0iCbICFRHBvL5uBucwjySLDXeV95slgFlFRr3Sie6pzVYwRAdI7Fdwodv7VW4FU6lt9wfnB5obNBi0-p6QGbiYYqGiO7DVEpgYxuqaLZ3W1ii4fpOBdsWawL_4uIhBSVCUaK9Zyk5UQslv5zyCP183-7HiNflqgH0teL6nb98NOX78Nlr4UCe5FBDmWDHgM1YM6N5_vdyd5-qt45-EoGSd2uwetYC7QykiFlXOgzuaKdss6E" alt="Downward Dog" class="w-full h-full object-cover" data-stitch-original-src="182998edeccfbead===../../images/yoga_pose_2_downdog.jpg">
+                <span data-design-text-token="mono-sm" class="absolute bottom-1.5 right-1.5 px-1.5 py-0.5 rounded bg-dark-surface-container-lowest text-dark-on-surface font-mono text-mono-sm tabular-nums">00:10–00:20</span>
+              </div>
+              <div class="p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">2. Downward Dog</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Adho Mukha · Stretch</span>
+              </div>
+            </button>
+
+            <button type="button" data-scene-idx="2" class="scene-card text-left h-full rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden flex flex-col cursor-pointer">
+              <div class="relative aspect-video">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAA6NSBD7UNIzm18K0zbvZ7cRUgpuVZ-8vFrxw27eG6FzLl4YXDbSpIJPpHy-jRMeIP5tEQ2IcoWGWieA5wA6oWEx3ouCGL3u4kPriKq-IYUMX7FCbuRAqh36NOoafRFDFraj1_9xga-y1j4gwH6oyOzvbFY8DClOg0mqL3g7U5xZCQl_IQ9SIE9GarNkB6ohM8Yjlci2QZt0w-u52VxZkWNe5RbQ5-28ZnBvBHuDgsWqeL-y057FeXHYJpHy65" alt="Warrior II" class="w-full h-full object-cover" data-stitch-original-src="98438093c6e39de8===../../images/yoga_pose_3_warrior2.jpg">
+                <span data-design-text-token="mono-sm" class="absolute bottom-1.5 right-1.5 px-1.5 py-0.5 rounded bg-dark-surface-container-lowest text-dark-on-surface font-mono text-mono-sm tabular-nums">00:20–00:30</span>
+              </div>
+              <div class="p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">3. Warrior II</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Virabhadrasana · Strength</span>
+              </div>
+            </button>
+
+            <button type="button" data-scene-idx="3" class="scene-card text-left h-full rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden flex flex-col cursor-pointer">
+              <div class="relative aspect-video">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6GwiJC0d4pXL2zMl2m3HWuUKq0_Xdl7gH9BP2Ud2YrnQsCeqBOFniDRfquapleykBb2c-brFgSgS8oTiYduhEqeX6hme8dCWeTxFKeMiR8m13dFGdJyGY1x8zH0qDU0SLHa18Jk99VF8YeuC1fyHmI5yxADwz7AmE6mj_Gl4uJZaBwtWpF53OgzTIwHO-cBjgvRoozPdCGxfrM2CY6UWM0WYEDRlXMJJg33fDQEECX3A9mP2o3M40lxc" alt="Tree Pose" class="w-full h-full object-cover" data-stitch-original-src="feb588222f5707f7===../../images/yoga_pose_4_tree.jpg">
+                <span data-design-text-token="mono-sm" class="absolute bottom-1.5 right-1.5 px-1.5 py-0.5 rounded bg-dark-surface-container-lowest text-dark-on-surface font-mono text-mono-sm tabular-nums">00:30–00:40</span>
+              </div>
+              <div class="p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">4. Tree Pose</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Vrksasana · Balance</span>
+              </div>
+            </button>
+
+            <button type="button" data-scene-idx="4" class="scene-card text-left h-full rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden flex flex-col cursor-pointer">
+              <div class="relative aspect-video">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7Qb4vvI7Kuo5cwI0VSbgDiiIq2c0GqVpT_LvyBThzd0oU9jjWEfw6qPc2kfSkco0xtFdw9WIqBXyg35qbFYIgkpEcLBuYdXyNsEJfnIUHBNGwZc5rd7mHRFXzfVnOmp7XNMs2RBPRHfujttDQp0w4gBRfor3Scf2EuPu90tXTlIkIbrWQB3l12Hjme76-8yOb3wmo3Nsx-60L67NeHHRqOphlo42x0CQUpFk40ingdz8dL5MyDALT7MhO" alt="Child&#39;s Pose" class="w-full h-full object-cover" data-stitch-original-src="13e31e0d99854dd4===../../images/yoga_pose_5_child.jpg">
+                <span data-design-text-token="mono-sm" class="absolute bottom-1.5 right-1.5 px-1.5 py-0.5 rounded bg-dark-surface-container-lowest text-dark-on-surface font-mono text-mono-sm tabular-nums">00:40–00:50</span>
+              </div>
+              <div class="p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">5. Child&#39;s Pose</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Balasana · Rest &amp; Exhale</span>
+              </div>
+            </button>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="5ee3d169f70bb0f4===../../images/yoga_pose_1_mountain.jpg|||182998edeccfbead===../../images/yoga_pose_2_downdog.jpg|||98438093c6e39de8===../../images/yoga_pose_3_warrior2.jpg|||feb588222f5707f7===../../images/yoga_pose_4_tree.jpg|||13e31e0d99854dd4===../../images/yoga_pose_5_child.jpg">
+    (function () {
+      const scenes = [
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrD_5_Lmx9KB31ARV_onbXZKXhtKRgGREQz7iUtipzM1yk8AR0ENNAnH5vC_UahuKpozQmEh1MtPLJUDsJ2zzsYV03VjnzMNKKVVrZMMe14Ki0jADbYJ3f79Rk5N8HlT0_qndAly4AvGBLcCXHs3gcvJKUP7oDXTsmzr8oguCRDZbnwM8d1iJYeO58ybpssp7xGCvpyJzvUgVbfWwlgnFzDHjMqfUreyy9Cbg83oUS7tyTQxuaH86-uV-926k9s', badge: 'Scene 1 · Mountain Pose (Tadasana)', caption: 'Stand tall with feet grounded, lengthen your spine, and take three slow morning breaths.' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrD6j_WABkwMKiD0iCbICFRHBvL5uBucwjySLDXeV95slgFlFRr3Sie6pzVYwRAdI7Fdwodv7VW4FU6lt9wfnB5obNBi0-p6QGbiYYqGiO7DVEpgYxuqaLZ3W1ii4fpOBdsWawL_4uIhBSVCUaK9Zyk5UQslv5zyCP183-7HiNflqgH0teL6nb98NOX78Nlr4UCe5FBDmWDHgM1YM6N5_vdyd5-qt45-EoGSd2uwetYC7QykiFlXOgzuaKdss6E', badge: 'Scene 2 · Downward Dog (Adho Mukha Svanasana)', caption: 'Lift your hips high, press palms into the mat, and gently lengthen the back of your legs.' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrAA6NSBD7UNIzm18K0zbvZ7cRUgpuVZ-8vFrxw27eG6FzLl4YXDbSpIJPpHy-jRMeIP5tEQ2IcoWGWieA5wA6oWEx3ouCGL3u4kPriKq-IYUMX7FCbuRAqh36NOoafRFDFraj1_9xga-y1j4gwH6oyOzvbFY8DClOg0mqL3g7U5xZCQl_IQ9SIE9GarNkB6ohM8Yjlci2QZt0w-u52VxZkWNe5RbQ5-28ZnBvBHuDgsWqeL-y057FeXHYJpHy65', badge: 'Scene 3 · Warrior II (Virabhadrasana II)', caption: 'Open your hips wide, extend both arms strong, and soften your gaze over your front hand.' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrA6GwiJC0d4pXL2zMl2m3HWuUKq0_Xdl7gH9BP2Ud2YrnQsCeqBOFniDRfquapleykBb2c-brFgSgS8oTiYduhEqeX6hme8dCWeTxFKeMiR8m13dFGdJyGY1x8zH0qDU0SLHa18Jk99VF8YeuC1fyHmI5yxADwz7AmE6mj_Gl4uJZaBwtWpF53OgzTIwHO-cBjgvRoozPdCGxfrM2CY6UWM0WYEDRlXMJJg33fDQEECX3A9mP2o3M40lxc', badge: 'Scene 4 · Tree Pose (Vrksasana)', caption: 'Root down through your standing foot, bring palms to heart center, and find steady balance.' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrA7Qb4vvI7Kuo5cwI0VSbgDiiIq2c0GqVpT_LvyBThzd0oU9jjWEfw6qPc2kfSkco0xtFdw9WIqBXyg35qbFYIgkpEcLBuYdXyNsEJfnIUHBNGwZc5rd7mHRFXzfVnOmp7XNMs2RBPRHfujttDQp0w4gBRfor3Scf2EuPu90tXTlIkIbrWQB3l12Hjme76-8yOb3wmo3Nsx-60L67NeHHRqOphlo42x0CQUpFk40ingdz8dL5MyDALT7MhO', badge: 'Scene 5 · Child\'s Pose (Balasana)', caption: 'Lower gently to the mat, rest your forehead down, and close with a calm, full exhale.' }
+      ];
+
+      let currentSec = 0;
+      let timer = null;
+      const stageImg = document.getElementById('stage-image');
+      const stageBadge = document.getElementById('stage-pose-badge');
+      const stageCaption = document.getElementById('stage-caption');
+      const timeReadout = document.getElementById('time-readout');
+      const timelineFill = document.getElementById('timeline-fill');
+      const playToggle = document.getElementById('play-toggle');
+      const playIcon = document.getElementById('play-icon');
+      const playLabel = document.getElementById('play-label');
+      const resetBtn = document.getElementById('reset-btn');
+      const cards = document.querySelectorAll('.scene-card');
+
+      function renderSecond(sec) {
+        const idx = Math.min(4, Math.floor(sec / 10));
+        const s = scenes[idx];
+        stageImg.src = s.img;
+        stageBadge.textContent = s.badge;
+        stageCaption.textContent = s.caption;
+        const mm = String(Math.floor(sec / 60)).padStart(2, '0');
+        const ss = String(sec % 60).padStart(2, '0');
+        timeReadout.textContent = mm + ':' + ss + ' / 00:50';
+        timelineFill.style.width = Math.max(4, (sec / 50) * 100) + '%';
+        cards.forEach(function (card, i) {
+          card.classList.toggle('border-2', i === idx);
+          card.classList.toggle('border-light-primary', i === idx);
+          card.classList.toggle('dark:border-dark-primary', i === idx);
+          card.classList.toggle('border', i !== idx);
+          card.classList.toggle('border-light-outline-variant', i !== idx);
+          card.classList.toggle('dark:border-dark-outline-variant', i !== idx);
+        });
+      }
+
+      function stopPlayback() {
+        if (timer) { clearInterval(timer); timer = null; }
+        playIcon.textContent = 'play_arrow';
+        playLabel.textContent = 'Play 50s Preview';
+      }
+
+      playToggle.addEventListener('click', function () {
+        if (timer) { stopPlayback(); return; }
+        if (currentSec >= 50) { currentSec = 0; }
+        playIcon.textContent = 'pause';
+        playLabel.textContent = 'Pause Preview';
+        timer = setInterval(function () {
+          currentSec += 1;
+          if (currentSec >= 50) {
+            renderSecond(50);
+            stopPlayback();
+          } else {
+            renderSecond(currentSec);
+          }
+        }, 1000);
+      });
+
+      resetBtn.addEventListener('click', function () {
+        stopPlayback();
+        currentSec = 0;
+        renderSecond(0);
+      });
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          const idx = Number(card.getAttribute('data-scene-idx'));
+          currentSec = idx * 10;
+          renderSecond(currentSec);
+        });
+      });
+
+      const toggleBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const root = document.documentElement;
+      try {
+        if (localStorage.getItem('createverse-theme') === 'light') {
+          root.classList.remove('dark');
+          themeIcon.textContent = 'dark_mode';
+        }
+      } catch (e) {}
+      toggleBtn.addEventListener('click', function () {
+        const isDark = root.classList.toggle('dark');
+        themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        try { localStorage.setItem('createverse-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+    })();
+  </script>
+
+
+</body></html>

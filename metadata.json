@@ -1,0 +1,8 @@
+{
+  "name": "CreateVerse AI",
+  "description": "Multi-engine AI video creation studio with prompt-to-video generation, interactive storyboards, character lock, voice profiles, and owner gate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
